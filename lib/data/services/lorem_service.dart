@@ -6,12 +6,14 @@ class LoremService {
 Future<String> fetchLorem() async {
 
   //http.get() sending request and waiting for response
-  final url = Uri.parse('https://lorem-api.com/api/lorem');
+  //hipsum returns a JSON list of sentences, and allows browser requests (CORS)
+  final url = Uri.parse('https://hipsum.co/api/?type=hipster-centric&sentences=2');
   final response = await http.get(url);
 
 //checking if the request succeeded and returning the lorem text
   if(response.statusCode == 200) {
-    return response.body;
+    final List<dynamic> data = jsonDecode(response.body);
+    return data.join(' ');
   } else {
     throw Exception("Failed to load Lorem Ipsum");
   }
