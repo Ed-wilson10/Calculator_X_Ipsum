@@ -2,7 +2,7 @@
 
 A Flutter app built to learn state management, HTTP and routing by hand: a working calculator, plus two screens that fetch filler text from public APIs.
 
-**Try it in the browser:** https://emmanuel-calc.netlify.app/
+**Try it in the browser:** https://calc-lorem-app.netlify.app/
 **Download the Android app:** [latest release](https://github.com/Ed-wilson10/Calculator_X_Ipsum/releases/latest)
 
 ## What it does
