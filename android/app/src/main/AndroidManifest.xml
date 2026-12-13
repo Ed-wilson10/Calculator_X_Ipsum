@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The two filler text screens fetch over HTTPS, so the release build
+         needs the INTERNET permission. Flutter only adds it to the debug and
+         profile manifests, which is why flutter run works without it. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="Calc X Ipsum"
         android:name="${applicationName}"
